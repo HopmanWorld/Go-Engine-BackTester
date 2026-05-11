@@ -1,0 +1,28 @@
+.DS_Store
+
+# Local toolchains and caches
+.cache/
+.tools/
+.venv-ml/
+
+# Generated outputs
+reports/
+/backtester
+
+# Raw datasets and local research dumps
+*.Last.txt
+*.csv
+*.tsv
+*.zip
+
+# Platform-specific and non-Go strategy files
+mt5/
+*.mq5
+*.mqh
+*.cs
+/FibTrader
+Go Backtester.rtf
+
+# Local notes and secrets
+.env
+.env.*
